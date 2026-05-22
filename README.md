@@ -366,6 +366,11 @@ This system can help organizations:
 
 ---
 
+## 🌐 Live Notebook View
+
+🔗 NBViewer:  
+https://nbviewer.org/github/someshvermagithub/customer-churn-ml-pipeline/blob/2e9f51723b87917733b008ced752099c020ac7c0/notebook/Customer_churn_pipline.ipynb
+
 # 👨‍💻 Author
 
 ## Somesh Verma
